@@ -1,0 +1,23 @@
+# verify-diffgraph 用の compose override。compose.yml に重ねて使う（scripts/verify.sh 経由）。
+# 開発中のインスタンス（ポート 80 / ./data の DB / .env）と衝突しないよう、
+# ホスト公開ポートをループバックのエフェメラルポートに、DB をコンテナ内の一時ファイルに差し替える。
+# 認証は Bearer（gh のトークン）で行うため OAuth App の値はダミーでよく、.env は読まない。
+services:
+  nginx:
+    ports: !override
+      - "127.0.0.1::80"
+
+  backend:
+    env_file: !reset []
+    environment:
+      GITHUB_CLIENT_ID: verify-dummy
+      GITHUB_CLIENT_SECRET: verify-dummy
+      GITHUB_CALLBACK_URL: http://127.0.0.1/auth/github/callback
+      SESSION_SECRET: verify-session-secret-not-for-production
+      DB_PATH: /tmp/diffgraph-verify.db
+      PORT: "8080"
+    develop: !reset {}
+
+  frontend:
+    env_file: !reset []
+    develop: !reset {}

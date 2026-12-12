@@ -8,6 +8,7 @@ Claude Code 向けの再利用可能な手順書（skill）を置くディレク
 | スキル | 概要 |
 |---|---|
 | [`new-issue-branch`](./new-issue-branch/SKILL.md) | 新規作業開始時の issue 起票 → develop ブランチ作成まで |
+| [`verify-diffgraph`](./verify-diffgraph/SKILL.md) | 隔離インスタンスを起動し、Playwright / API で実機の動作を証拠付きで確かめる |
 
 ## SKILL.md の書式
 
