@@ -22,3 +22,6 @@ data/
 
 # docs
 docs/etc
+
+# verify-diffgraph スキルの証拠（スクリーンショット・ログ）
+.verify-artifacts/

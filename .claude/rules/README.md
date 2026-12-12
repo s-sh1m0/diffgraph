@@ -11,6 +11,7 @@ Claude Code（および類似 AI エージェント）向けの **領域別ル�
 | [`go-style.md`](./go-style.md) | Go コーディング規約（バックエンド） |
 | [`backend-architecture.md`](./backend-architecture.md) | バックエンド アーキテクチャ規約（オニオン + DIP） |
 | [`frontend-style.md`](./frontend-style.md) | TypeScript / React 規約（フロントエンド） |
+| [`pstack-models.md`](./pstack-models.md) | pstack プラグインのロール別モデル設定（Fable は使わない） |
 
 ## 追加ルール
 

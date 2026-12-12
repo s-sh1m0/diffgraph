@@ -1,6 +1,5 @@
 {
   "permissions": {
-    "defaultMode": "acceptEdits",
     "allow": [
       "Edit",
       "Bash(mkdir *)",
@@ -72,6 +71,10 @@
       "Bash(wget *)",
       "Bash(curl *)",
       "Bash(git merge *)"
-    ]
+    ],
+    "defaultMode": "acceptEdits"
+  },
+  "enabledPlugins": {
+    "pstack@cursor-plugins": true
   }
 }
